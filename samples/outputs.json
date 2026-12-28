@@ -1,0 +1,93 @@
+{
+  "task1": [
+    {
+      "id": 1,
+      "complaint": "The motor is overheating and there is a burning smell.",
+      "category": "Mechanical",
+      "priority": "High",
+      "reason": "The motor is overheating and emitting a burning smell, which indicates a significant safety risk.",
+      "created_at": "2026-12-28T03:15:22+00:00"
+    },
+    {
+      "id": 2,
+      "complaint": "The conveyor belt is making unusual noises.",
+      "category": "Mechanical",
+      "priority": "Medium",
+      "reason": "Unusual noises from a conveyor belt indicate potential mechanical wear or misalignment that could lead to equipment failure.",
+      "created_at": "2026-12-28T03:15:23+00:00"
+    },
+    {
+      "id": 3,
+      "complaint": "The temperature sensor is not showing readings.",
+      "category": "Sensor",
+      "priority": "Medium",
+      "reason": "The failure of the temperature sensor to provide readings prevents accurate monitoring of equipment conditions.",
+      "created_at": "2026-12-28T03:15:24+00:00"
+    },
+    {
+      "id": 4,
+      "complaint": "Something is wrong with the machine.",
+      "category": "Unknown",
+      "priority": "Low",
+      "reason": "The complaint lacks sufficient detail to determine the nature or severity of the issue.",
+      "created_at": "2026-12-28T03:15:25+00:00"
+    }
+  ],
+  "task5": [
+    {
+      "request": "Calculate downtime cost for 8 hours at 1500 per hour.",
+      "tool_results": [
+        {
+          "tool": "calculate_downtime",
+          "status": "success",
+          "arguments": {
+            "hours": 8.0,
+            "cost_per_hour": 1500.0
+          },
+          "result": {
+            "downtime_cost": 12000.0
+          }
+        }
+      ],
+      "answer": null
+    },
+    {
+      "request": "Parts cost 4000 and labour is 2500. Estimate the repair cost.",
+      "tool_results": [
+        {
+          "tool": "estimate_repair_cost",
+          "status": "success",
+          "arguments": {
+            "parts_cost": 4000.0,
+            "labor_cost": 2500.0
+          },
+          "result": {
+            "repair_cost": 6500.0
+          }
+        }
+      ],
+      "answer": null
+    },
+    {
+      "request": "Summarise: Pump 3 leaked at the seal. Seal replaced, tested for 1 hour, no leak.",
+      "tool_results": [
+        {
+          "tool": "generate_summary",
+          "status": "success",
+          "arguments": {
+            "report_text": "Pump 3 leaked at the seal. Seal replaced, tested for 1 hour, no leak."
+          },
+          "result": {
+            "summary": "Pump 3 experienced a seal leak that has since been repaired. Following the replacement, the pump was tested for one hour and confirmed to be leak-free."
+          }
+        }
+      ],
+      "answer": null
+    },
+    {
+      "request": "What is preventive maintenance?",
+      "tool_results": [],
+      "answer": "Preventive maintenance (PM) is a proactive approach to maintenance where equipment, machinery, or assets are serviced, inspected, and repaired at scheduled intervals\u2014even if they are currently functioning correctly.\n\nThe primary goal of preventive maintenance is to **prevent unexpected failures** and extend the lifespan of equipment, rather than waiting for something to break before fixing it (which is known as \"reactive\" or \"breakdown\" maintenance).\n\n### Key Characteristics of Preventive Maintenance:\n*   **Scheduled:** Tasks are performed based on time (e.g., every month), usage (e.g., every 500 hours of operation), or condition (e.g., when a sensor detects a specific vibration level).\n*   **Planned:** Because the maintenance is scheduled, parts, labor, and tools can be prepared in advance, minimizing downtime.\n*   **Proactive:** It focuses on identifying small issues\u2014like wear and tear, lubrication needs, or loose components\u2014before they escalate into major, costly repairs.\n\n### Common Examples:\n*   **Automotive:** Changing your car's oil every 5,000 miles or rotating the tires.\n*   **HVAC:** Replacing air filters in a building\u2019s heating and cooling system every three months.\n*   **Manufacturing:** Lubricating conveyor belt bearings on a weekly basis to prevent overheating.\n\n### Benefits of Preventive Maintenance:\n1.  **Reduced Downtime:** By catching issues early, you avoid the sudden, unplanned shutdowns that halt production or service.\n2.  **Cost Savings:** It is generally much cheaper to replace a small part (like a belt or filter) than to repair the catastrophic damage caused by that part failing.\n3.  **Increased Safety:** Well-maintained equipment is less likely to malfunction in ways that could endanger operators or users.\n4.  **Extended Asset Life:** Regular care keeps equipment running efficiently for longer, delaying the need for expensive replacements.\n\nIn short, preventive maintenance is the \"ounce of prevention\" that is worth a \"pound of cure.\""
+    }
+  ]
+}

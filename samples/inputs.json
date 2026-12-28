@@ -1,0 +1,8 @@
+{"task1": ["The motor is overheating and there is a burning smell.",
+           "The conveyor belt is making unusual noises.",
+           "The temperature sensor is not showing readings.",
+           "Something is wrong with the machine."],
+ "task5": ["Calculate downtime cost for 8 hours at 1500 per hour.",
+           "Parts cost 4000 and labour is 2500. Estimate the repair cost.",
+           "Summarise: Pump 3 leaked at the seal. Seal replaced, tested for 1 hour, no leak.",
+           "What is preventive maintenance?"]}
